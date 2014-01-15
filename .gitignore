@@ -4,3 +4,5 @@
 .Rproj.user
 .RData
 modules.Rproj
+config.bat
+node_modules
